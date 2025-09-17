@@ -3,8 +3,7 @@
 A smooth, responsive, and interactive Rock-Paper-Scissors game built with modern web technologies.
 
 🕹️ Live Demo
-
-(You can add your GitHub Pages link here once hosted)
+https://yash-pathaksjp.github.io/RockPaperScissors-RPS-/
 
 ✨ Features
 
