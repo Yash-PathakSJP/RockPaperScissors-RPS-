@@ -78,7 +78,6 @@ function play(userChoice) {
   trainingData.push({ input: userMoves.join(" "), output: userChoice });
   if (trainingData.length > 50) trainingData.shift();
 
-  // only retrain every 3 rounds in hard mode
   if (difficulty === "hard" && round % 3 === 0) {
     trainAI();
   }
@@ -87,18 +86,18 @@ function play(userChoice) {
   let resultText = "";
 
   if (userChoice === aiChoice) {
-    resultText = "🤝 It's a Draw!";
+    resultText = " It's a Draw!";
     playSound(soundDraw);
   } else if (
     (userChoice === "rock" && aiChoice === "scissor") ||
     (userChoice === "paper" && aiChoice === "rock") ||
     (userChoice === "scissor" && aiChoice === "paper")
   ) {
-    resultText = "✅ You Win!";
+    resultText = "You Win!";
     playerScore++;
     playSound(soundWin);
   } else {
-    resultText = "❌ AI Wins!";
+    resultText = " AI Wins!";
     aiScore++;
     playSound(soundLose);
   }
@@ -143,3 +142,4 @@ function playSound(audio) {
   audio.currentTime = 0;
   audio.play().catch(() => {});
 }
+
